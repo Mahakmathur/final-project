@@ -48,10 +48,7 @@ const FreelancerSignin = () => {
                     </div>
                 </div> 
                 <div className="or_signin_container">
-                    <div className="or_signin_text">Or</div>
-                </div>
-                <div className='alternate_login_options'>
-                    <button>Channeli Login</button>
+                    
                 </div>
                 {
                     errorMessage ? 

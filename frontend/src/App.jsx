@@ -1,6 +1,9 @@
 import "./App.css";
 import Landing from "./pages/Landing";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import AdminLogin from './pages/AdminLogin';
+import AdminDashboard from './pages/AdminDashboard';
+import AdminPanelNav from './components/AdminPanelNav';
 import SignupPage from "./pages/SignupPage";
 import SigninPage from "./pages/SigninPage";
 import ProducerDashboard from "./pages/ProducerDashboard";
@@ -33,6 +36,8 @@ function App() {
                 />
                 <Route path="/chat/:role/:username" element={<ChatView />} />
                 <Route path="/job/:jobId" element={<PostDetail />} />
+                <Route path="/admin/login" element={<AdminLogin onLogin={() => window.location.href = '/admin'} />} />
+                <Route path="/admin" element={<><AdminPanelNav /><AdminDashboard /></>} />
             </Routes>
         </Router>
     );

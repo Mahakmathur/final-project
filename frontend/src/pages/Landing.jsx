@@ -61,6 +61,12 @@ const Landing = () => {
                             <h1 className="landing_text">Dreams and Reality</h1>
                         </div>
                         <h2 className="landing_typewrited_text"><span>{text}</span><span><Cursor cursorStyle="|"/></span></h2>
+                        <button
+                            style={{ marginTop: 24, padding: '10px 24px', fontSize: 18, background: '#222', color: '#fff', border: 'none', borderRadius: 6, cursor: 'pointer' }}
+                            onClick={() => navigate('/admin/login')}
+                        >
+                            Admin Login
+                        </button>
                     </div>
                 </div>
             </div>

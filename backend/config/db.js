@@ -7,7 +7,7 @@ const { MONGODB_URI, NODE_ENV } = process.env;
 
 // Set up Mongoose connection
 mongoose.connect(MONGODB_URI, {
-    dbName: 'RetrocraftHub',
+    dbName: 'Final',
 });
 
 const db = mongoose.connection;
